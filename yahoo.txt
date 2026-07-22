@@ -109,3 +109,7 @@
 ||upbeatdualyahoo.com^
 ||yahoofs.com^
 ||yahooh.xyz^
+||beap.gemini.yahoo.com
+||adserver.yahoo.com
+||ads.yahoo.com
+||analytics.yahoo.com
